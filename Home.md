@@ -49,7 +49,9 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 <a name="Configuration"></a>
 # Configuration instructions
 
-This extension is not manageable. A manual configuration is needed.   
+Once registered, this extension is integrated to the normal process of a JEE analysis.   
+With CMS, it requires the manual creation of an Analysis Unit.   
+With Console, since .queue file extension is unique, the generic discoverer should create the UA job automatically.   (Since Console 1.18)
 
 <a name="Operation"></a>
 # Operation instructions
@@ -57,7 +59,7 @@ This extension is not manageable. A manual configuration is needed.
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
 
-Create UA Analysis Unit, with language Queue, and seect the root of the source code in Deploy folder.    
+Create an UA Analysis Unit, with language `Queue`, and select the root of the application's source code in Deploy folder.    
  
 
 <a name="Analysis"></a>
