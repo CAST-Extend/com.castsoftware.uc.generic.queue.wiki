@@ -53,6 +53,8 @@ Once registered, this extension is integrated to the normal process of a JEE ana
 With CMS, it requires the manual creation of an Analysis Unit.   
 With Console, since .queue file extension is unique, the generic discoverer should create the UA job automatically.   (Since Console 1.18)
 
+A custom dependance should be created (in CMS or in Console), from JEE technology, to UA Queue technology or Analysis Unit.  
+
 <a name="Operation"></a>
 # Operation instructions
 
