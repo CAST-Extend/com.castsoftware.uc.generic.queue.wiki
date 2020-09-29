@@ -82,16 +82,17 @@ As for any analysis, the following checks must be performed in order to ensure c
 # What results can you expect?
 New queue objects of type `QueueObject` will be created, to materialize Message Queue referenced by the source code.   
 
+<a name="objects"></a>
+## List of custom objects
+| ID          | icon     | Custom object type    | 
+| ------------|:--------:|:----------------------|
+| 2113005     |<img src="https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/QueueObject.ICO" alt="Queue Object" width="32" height="32"> |Queue Object |
+
+
 <a name="rules"></a>
 ## List of quality rules
 
 - none  
-
-<a name="objects"></a>
-## List of objects
-
-- QueueObject   
-
 
 <a name="KnownIssues"></a>
 # Known issues
@@ -101,7 +102,7 @@ New queue objects of type `QueueObject` will be created, to materialize Message 
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- bla 
+- more automation (detection in source code) is welcome   
 
 
 <a name="RNs"></a>
