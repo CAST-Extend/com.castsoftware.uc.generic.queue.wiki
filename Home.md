@@ -14,6 +14,7 @@ The extension is published under GNU LGPL v3 open source license
    - [Analysis processing](#Analysis)
    - [Checks to be performed upon analysis](#Checks)
 - [What results can you expect?](#expect)
+   - [List of objects](#objects)
    - [List of quality rules](#rules)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
@@ -25,16 +26,16 @@ This extension provides a mean to create generic queue objects.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your JEE Analysis uses messages queues and it is not supported by standard XXX.   
-Then you have to prepare 1 or more files with the .queue extension, to materialize the message queues.   
-This extension is responsible to insert the objects accordign to the description founf in *.queue files.    
-
+When your JEE Analysis uses messages queues and it is not supported by standard extension `Message Queues Extension`.   
+Then you have to prepare one or more files with the .queue extension, to materialize the message queues.   
+This extension is responsible to insert the objects according to the description found in *.queue files.    
+Linkage will be performed thanks to a dependency.
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
 This extension is compatible with all AIP versions from 7.3.6 to 8.3.27, and will be also in future versions.   
-It relies on Universal Analyzer engine.       
+It relies on Universal Analyzer and SDK.       
 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
@@ -85,6 +86,11 @@ New queue objects of type `QueueObject` will be created, to materialize Message 
 ## List of quality rules
 
 - none  
+
+<a name="objects"></a>
+## List of objects
+
+- QueueObject   
 
 
 <a name="KnownIssues"></a>
