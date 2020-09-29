@@ -86,7 +86,7 @@ New queue objects of type `QueueObject` will be created, to materialize Message 
 ## List of custom objects
 | ID          | icon     | Custom object type    | 
 | ------------|:--------:|:----------------------|
-| 2113005     |<img src="https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/QueueObject.ICO" alt="Queue Object" width="32" height="32"> |Queue Object |
+| 2113005     |<img src="https://github.com/CAST-Extend/com.castsoftware.uc.generic.queue/blob/master/QueueObject.ICO" alt="Queue Object" width="32" height="32"> |Queue Object |
 
 
 <a name="rules"></a>
